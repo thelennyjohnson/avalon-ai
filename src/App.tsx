@@ -145,6 +145,7 @@ function useCycle(length: number, ms: number) {
 }
 
 const discussionsUrl = 'https://github.com/thelennyjohnson/avalon-ai/discussions';
+const briefUrl = 'https://github.com/thelennyjohnson/avalon-ai/blob/main/docs/TECHNICAL_BRIEF.pdf';
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -233,7 +234,7 @@ function App() {
           <a href="#stack" onClick={closeMenu}>Security stack</a>
           <a href="#markets" onClick={closeMenu}>Use cases</a>
           <a href="#roadmap" onClick={closeMenu}>Roadmap</a>
-          <a className="nav-cta" href={discussionsUrl} target="_blank" rel="noreferrer" onClick={closeMenu}>
+          <a className="nav-cta" href={briefUrl} target="_blank" rel="noreferrer" onClick={closeMenu}>
             Read the brief <ArrowRight size={15} />
           </a>
         </nav>
@@ -246,7 +247,7 @@ function App() {
             <p className="hero-intro">Avalon turns transaction intent into a bounded, recoverable decision for Web3 wallets, protocols, and autonomous agents.</p>
             <div className="hero-actions">
               <a className="button button-dark" href="#model">Explore the model <ArrowDownRight size={16} /></a>
-              <a className="text-button" href={discussionsUrl} target="_blank" rel="noreferrer">Request the brief <ArrowRight size={16} /></a>
+              <a className="text-button" href={briefUrl} target="_blank" rel="noreferrer">Read the brief <ArrowRight size={16} /></a>
             </div>
             <div className="hero-footnote"><span>Security before execution</span></div>
           </div>
@@ -478,7 +479,7 @@ function App() {
         </section>
       </main>
 
-      <footer className="site-footer section-frame"><div className="brand"><span className="brand-mark"><AvalonMark size={26} /></span><span>Avalon <em>AI</em></span></div><span>© 2026 Avalon AI</span><a href="https://github.com/thelennyjohnson/avalon-ai" target="_blank" rel="noreferrer">Technical brief <ExternalLink size={14} /></a></footer>
+      <footer className="site-footer section-frame"><div className="brand"><span className="brand-mark"><AvalonMark size={26} /></span><span>Avalon <em>AI</em></span></div><span>© 2026 Avalon AI</span><a href={briefUrl} target="_blank" rel="noreferrer">Technical brief <ExternalLink size={14} /></a></footer>
     </div>
   );
 }
